@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Now | Joy Traditional Cookery Art</title>
+  <link rel="icon" type="image/jpeg" href="images/1000709548.jpg" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <img src="images/1000709548.jpg" alt="Joy Traditional Cookery Art Logo" />
+        <span>Joy Traditional Cookery Art</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">Menu</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="experience.html">Experience</a>
+        <a href="gallery.html">Gallery</a>
+        <a class="active" href="booking.html">Book Now</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="reveal visible">
+      <div class="sec-head">
+        <h2>Book / Request Availability</h2>
+        <p>Send your preferred date and group details directly to WhatsApp (0716085945) or Email.</p>
+      </div>
+      <div class="card">
+        <form id="bookingForm">
+          <div>
+            <label for="guestName">Your Name</label>
+            <input id="guestName" type="text" required placeholder="Alex Morgan" />
+          </div>
+          <div>
+            <label for="guestEmail">Your Email</label>
+            <input id="guestEmail" type="email" required placeholder="alex@example.com" />
+          </div>
+          <div>
+            <label for="visitDate">Preferred Date</label>
+            <input id="visitDate" type="date" required />
+          </div>
+          <div>
+            <label for="guestsCount">Number of Guests</label>
+            <input id="guestsCount" type="number" min="1" value="2" required />
+          </div>
+          <div class="full">
+            <label for="experienceType">Experience</label>
+            <select id="experienceType">
+              <option>Cookery Class</option>
+              <option>Restaurant</option>
+              <option>Cookery Class + Restaurant</option>
+            </select>
+          </div>
+          <div class="full">
+            <label for="notes">Dietary Preferences / Notes</label>
+            <textarea id="notes" placeholder="Vegetarian, allergies, spice level..."></textarea>
+          </div>
+          <div class="full btns">
+            <button type="button" class="btn btn-whatsapp" id="waBtn">Book via WhatsApp</button>
+            <button type="button" class="btn btn-email" id="emailBtn">Book via Email</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="images/1000709548.jpg" alt="Joy Traditional Cookery Art Logo" />
+    <p><strong>Joy Traditional Cookery Art and Restaurants</strong></p>
+    <p>No 197, Kashyapagama, Habarana • habaranajoytraditional@gmail.com</p>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
